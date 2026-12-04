@@ -41,29 +41,29 @@ I am the product owner/manager/engineer and Claude is the coder/tester/devops. I
 So the reason for generating this was to determine the impact of AI on my coding habits in a data driven manner, as well as the qualitiative boost of being a happier coder. Hence here I publish relative numbers not absolute numbers where I can. If you really like this, message me and I might consider making it a 'public repo' for others to use*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-dark.svg?v=cdc603c3f94a0b2bd5932b5a7e1a808f9250b6e4c3bdc1f91a772b670e38b47d">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-light.svg?v=6d95400dd9e13d3d3847ad3064ac4a0f5b67560c00cbd209fc7b7252a29b57cf">
-  <img alt="GitHub activity overview" src="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-light.svg?v=6d95400dd9e13d3d3847ad3064ac4a0f5b67560c00cbd209fc7b7252a29b57cf">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-dark.svg?v=c7dd4e2907746f91ae62042bc8f4e9747c4296ee8153902dd7997575b2fc52e9">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-light.svg?v=05fa150ea49e7deb1b36d7ba8d71ed5e26fdaf46dfc9272a5d4acd791f224dce">
+  <img alt="GitHub activity overview" src="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-light.svg?v=05fa150ea49e7deb1b36d7ba8d71ed5e26fdaf46dfc9272a5d4acd791f224dce">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-habits-dark.svg?v=652acc9e80857bddae569429997a6ea9ef16c086f494f3eeee51a505e68c7bf7">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-habits-light.svg?v=8cffb55b557a0cbac7c8aa662ed72cf929865351ba988c4d9b371f13efc2cf1f">
-  <img alt="Coding habits" src="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-habits-light.svg?v=8cffb55b557a0cbac7c8aa662ed72cf929865351ba988c4d9b371f13efc2cf1f">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-habits-dark.svg?v=42a7b5b7343950aee72006d8c54a5509d6530ce3710baad575cf63ae6bdfef87">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-habits-light.svg?v=4a558da99d55bbe316767893edc28946f63014e2a335a8b3438c35fbf776b4bc">
+  <img alt="Coding habits" src="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-habits-light.svg?v=4a558da99d55bbe316767893edc28946f63014e2a335a8b3438c35fbf776b4bc">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-badges-dark.svg?v=ef318d56696b3bb6318e2bdc86839e2eacb494933bc7abcc32647eed077fb982">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-badges-light.svg?v=d2f1a1419c4127b0f9bbba0aa72cd1253777c126da95cda264da663598d8ae9b">
-  <img alt="Fun things" src="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-badges-light.svg?v=d2f1a1419c4127b0f9bbba0aa72cd1253777c126da95cda264da663598d8ae9b">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-badges-dark.svg?v=b36a525420b735020a52f5ec6567e5f9cfe7d54a625324967b83ddbde300fec4">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-badges-light.svg?v=bd857a0e63855d9ecaa487a036f852b66d08d6337f3b28d0dddd85aa8f67fa65">
+  <img alt="Fun things" src="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-badges-light.svg?v=bd857a0e63855d9ecaa487a036f852b66d08d6337f3b28d0dddd85aa8f67fa65">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-records-dark.svg?v=6a9916adf8ac08a65066ea772870496a94905044b83f27c6d4d6f42cb5716571">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-records-light.svg?v=0245b6163c3cf9b333135c756d7d1fa7acc6e0362aa9034d8b646859528cbef4">
-  <img alt="Most active" src="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-records-light.svg?v=0245b6163c3cf9b333135c756d7d1fa7acc6e0362aa9034d8b646859528cbef4">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-records-dark.svg?v=d239765af77c18b591a87cc8f8f4bde2744e62b9891dc637197452d18d4f261f">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-records-light.svg?v=1c013206552ef279a0230bbfe0ea021f35ee4bd24754a24593bd83273fca8549">
+  <img alt="Most active" src="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-records-light.svg?v=1c013206552ef279a0230bbfe0ea021f35ee4bd24754a24593bd83273fca8549">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-compare-dark.svg?v=7e73a6245046900a17504e0588517bb0576ed9217183692ad78a698eafe49d91">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-compare-light.svg?v=8d02fca387af66477998e7141cea745fd37e7b46f4f76153f4a241c2b237bf85">
-  <img alt="Compared with before" src="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-compare-light.svg?v=8d02fca387af66477998e7141cea745fd37e7b46f4f76153f4a241c2b237bf85">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-compare-dark.svg?v=b50815c15fd2b86ba10a2a2330ec9847c53f7c7e6874e93e7380294fdf7030df">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-compare-light.svg?v=9cac799bda6dd001d05d9b92c898ee603c0bb72c8c127b492501a20233ed6cb3">
+  <img alt="Compared with before" src="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-compare-light.svg?v=9cac799bda6dd001d05d9b92c898ee603c0bb72c8c127b492501a20233ed6cb3">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elentophanes/elentophanes/main/stats/activity-review-dark.svg?v=09cca6c641e6a03668a32c59a6eaad7ef7167eb33db8cc05942918b9758df703">
