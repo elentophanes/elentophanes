@@ -287,12 +287,12 @@
             stroke="#30363d"
             stroke-width="1"/>
         
-<rect x="109.00" y="315.11" width="36.29" height="22.89" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="153.29" y="322.34" width="36.29" height="15.66" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="197.57" y="328.00" width="36.29" height="10.00" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="241.86" y="326.92" width="36.29" height="11.08" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="286.14" y="324.39" width="36.29" height="13.61" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="330.43" y="323.30" width="36.29" height="14.70" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="109.00" y="315.18" width="36.29" height="22.82" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="153.29" y="322.50" width="36.29" height="15.50" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="197.57" y="328.03" width="36.29" height="9.97" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="241.86" y="326.95" width="36.29" height="11.05" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="286.14" y="324.43" width="36.29" height="13.57" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="330.43" y="323.35" width="36.29" height="14.65" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 <rect x="374.71" y="298.00" width="36.29" height="40.00" rx="1.5" fill="#3fb950" fill-opacity="1"/>
 
         <text
@@ -692,5 +692,5 @@
                 159 days
             </text>
             
-<text x="508" y="715" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#6e7681">Updated 4 Dec 2026 05:44</text>
+<text x="508" y="715" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#6e7681">Updated 4 Dec 2026 15:50</text>
 </svg>
