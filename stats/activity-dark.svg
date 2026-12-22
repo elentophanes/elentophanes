@@ -539,12 +539,12 @@
         </clipPath>
         
 <g clip-path="url(#language-bar)">
-<rect x="105.00" y="548" width="164.04" height="8" fill="#e5cd45"/>
-<rect x="269.04" y="548" width="120.13" height="8" fill="#3572A5"/>
-<rect x="389.17" y="548" width="11.95" height="8" fill="#e34c26"/>
-<rect x="401.12" y="548" width="3.95" height="8" fill="#8091aa"/>
-<rect x="405.07" y="548" width="3.38" height="8" fill="#b299cc"/>
-<rect x="408.45" y="548" width="6.55" height="8" fill="#6e7681"/>
+<rect x="105.00" y="548" width="163.76" height="8" fill="#e5cd45"/>
+<rect x="268.76" y="548" width="119.92" height="8" fill="#3572A5"/>
+<rect x="388.68" y="548" width="11.93" height="8" fill="#e34c26"/>
+<rect x="400.61" y="548" width="3.94" height="8" fill="#8091aa"/>
+<rect x="404.55" y="548" width="3.67" height="8" fill="#b299cc"/>
+<rect x="408.22" y="548" width="6.78" height="8" fill="#6e7681"/>
 </g>
 
         <circle
@@ -561,7 +561,7 @@
             font-size="11"
             fill="#e6edf3">
             OpenSCAD
-            <tspan fill="#6e7681">52.9%</tspan>
+            <tspan fill="#6e7681">52.8%</tspan>
         </text>
             
 
@@ -579,7 +579,7 @@
             font-size="11"
             fill="#e6edf3">
             Python
-            <tspan fill="#6e7681">38.8%</tspan>
+            <tspan fill="#6e7681">38.7%</tspan>
         </text>
             
 
@@ -597,7 +597,7 @@
             font-size="11"
             fill="#e6edf3">
             HTML
-            <tspan fill="#6e7681">3.9%</tspan>
+            <tspan fill="#6e7681">3.8%</tspan>
         </text>
             
 
@@ -633,7 +633,7 @@
             font-size="11"
             fill="#e6edf3">
             CSS
-            <tspan fill="#6e7681">1.1%</tspan>
+            <tspan fill="#6e7681">1.2%</tspan>
         </text>
             
 
@@ -651,8 +651,8 @@
             font-size="11"
             fill="#e6edf3">
             Other
-            <tspan fill="#6e7681">2.1%</tspan>
+            <tspan fill="#6e7681">2.2%</tspan>
         </text>
             
-<text x="508" y="623" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#6e7681">Updated 22 Dec 2026 23:40</text>
+<text x="508" y="623" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#6e7681">Updated 23 Dec 2026 00:14</text>
 </svg>
