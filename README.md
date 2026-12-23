@@ -4,6 +4,18 @@ I'm an electrical engineer ⚡ by training who graduated when computer science a
 
 When at home I have many hobbies and coding is now one of them. My hobbies include 3D printing 🖨️ and IoT. Other activities include Home Assistant <img src="icons/home-assistant.png" width="24" height="24" alt="Home Assistant">, IP networking, WiFi  <img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Wi-fi_alliance_logo.png" width="24" alt=""> 🛜, model railways 🚂, Raspberry Pi <img src="icons/raspberry-pi.png" width="24" height="24" alt="Raspberry Pi">, MagicMirror² <img src="icons/magicmirror.png" width="24" height="24" alt="MagicMirror">, ESP32 <img src="icons/ESP32.png" width="24" height="24" alt="ESP32">, Flight tracking ✈️,... I also do outdoor things like boating 🚤, construction 🪚, skiing 🎿 & hiking 🥾.
 
+## Featured projects
+
+**Code**
+
+- <img src="icons/magicmirror.png" width="24" height="24" alt="MagicMirror"> **[MMM-SeasonalBorders](https://github.com/elentophanes/MMM-SeasonalBorders)**: a MagicMirror² module that draws an animated border around the mirror and changes it with the season. [Try the live preview](https://elentophanes.github.io/MMM-SeasonalBorders/preview.html) in your browser.
+- 🕷️ **[Desk_Critter](https://github.com/elentophanes/Desk_Critter)**: a little critter that sits on your taskbar and tells you when Claude, a render or a script has finished or needs you.
+
+**3D prints on MakerWorld**
+
+- 🚂 **Modular model railway track supports** for [N](https://makerworld.com/en/models/2373561-n-gauge-model-railway-modular-track-support-system), [H0](https://makerworld.com/en/models/3821192-h0-gauge-model-railway-modular-track-system) and [Z](https://makerworld.com/en/models/3820821-z-gauge-model-railway-modular-track-support-system) gauge, with matching [N gauge bridges and viaducts](https://makerworld.com/en/models/3627519-n-gauge-model-railway-modular-bridges-viaducts).
+- 📐 **Workshop gauges**: customisable [radius gauges](https://makerworld.com/en/models/3368609-radius-gauges-configurable) and [angle gauges](https://makerworld.com/en/models/3381487-angle-gauges-customisable).
+
 ## What I make
 
 When I 3D print I like to develop customisable useful objects. To achieve this I work with OpenSCAD <img src="icons/openscad.png" width="24" height="24" alt="OpenSCAD"> to generate parameterised 🛠️ models. The end consumer of a model can then adjust the output to produce what they need. The models are typically made with useful features, selectable content 📋, error checked ⚠️ and auto scaled 📐. I print test all designs, although there are often so many variants I can't test them all 🤷‍♂️.
