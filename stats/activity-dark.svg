@@ -55,7 +55,7 @@
                 font-size="13"
                 font-weight="600"
                 fill="#e6edf3">
-                42
+                41
             </text>
             
 
@@ -77,7 +77,7 @@
                 font-size="13"
                 font-weight="600"
                 fill="#e6edf3">
-                5
+                6
             </text>
             
 
@@ -382,7 +382,7 @@
 <rect x="315.67" y="495.77" width="17.83" height="12.23" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 <rect x="341.50" y="495.90" width="17.83" height="12.10" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 <rect x="367.33" y="468.00" width="17.83" height="40.00" rx="1.5" fill="#3fb950" fill-opacity="1"/>
-<rect x="393.17" y="494.56" width="17.83" height="13.44" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="393.17" y="493.73" width="17.83" height="14.27" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 
         <text
             x="117.9"
@@ -539,12 +539,12 @@
         </clipPath>
         
 <g clip-path="url(#language-bar)">
-<rect x="105.00" y="548" width="160.15" height="8" fill="#e5cd45"/>
-<rect x="265.15" y="548" width="119.20" height="8" fill="#3572A5"/>
-<rect x="384.34" y="548" width="12.40" height="8" fill="#e34c26"/>
-<rect x="396.74" y="548" width="10.04" height="8" fill="#f1e05a"/>
-<rect x="406.78" y="548" width="4.05" height="8" fill="#8091aa"/>
-<rect x="410.83" y="548" width="4.17" height="8" fill="#6e7681"/>
+<rect x="105.00" y="548" width="158.66" height="8" fill="#e5cd45"/>
+<rect x="263.66" y="548" width="119.73" height="8" fill="#3572A5"/>
+<rect x="383.39" y="548" width="12.35" height="8" fill="#e34c26"/>
+<rect x="395.74" y="548" width="10.91" height="8" fill="#f1e05a"/>
+<rect x="406.65" y="548" width="4.20" height="8" fill="#8091aa"/>
+<rect x="410.85" y="548" width="4.15" height="8" fill="#6e7681"/>
 </g>
 
         <circle
@@ -561,7 +561,7 @@
             font-size="11"
             fill="#e6edf3">
             OpenSCAD
-            <tspan fill="#6e7681">51.7%</tspan>
+            <tspan fill="#6e7681">51.2%</tspan>
         </text>
             
 
@@ -579,7 +579,7 @@
             font-size="11"
             fill="#e6edf3">
             Python
-            <tspan fill="#6e7681">38.5%</tspan>
+            <tspan fill="#6e7681">38.6%</tspan>
         </text>
             
 
@@ -615,7 +615,7 @@
             font-size="11"
             fill="#e6edf3">
             JavaScript
-            <tspan fill="#6e7681">3.2%</tspan>
+            <tspan fill="#6e7681">3.5%</tspan>
         </text>
             
 
@@ -633,7 +633,7 @@
             font-size="11"
             fill="#e6edf3">
             PowerShell
-            <tspan fill="#6e7681">1.3%</tspan>
+            <tspan fill="#6e7681">1.4%</tspan>
         </text>
             
 
@@ -654,5 +654,5 @@
             <tspan fill="#6e7681">1.3%</tspan>
         </text>
             
-<text x="508" y="623" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#6e7681">Updated 23 Dec 2026 11:45</text>
+<text x="508" y="623" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#6e7681">Updated 23 Dec 2026 14:47</text>
 </svg>
