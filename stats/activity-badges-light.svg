@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg"
                   width="520"
-                  height="498"
-                  viewBox="0 0 520 498">
+                  height="524"
+                  viewBox="0 0 520 524">
 
         <rect
             x="1"
             y="1"
             width="518"
-            height="496"
+            height="522"
             rx="10"
             fill="#ffffff"
             stroke="#d0d7de"
@@ -339,7 +339,7 @@
         <rect
             x="216"
             y="196"
-            width="97"
+            width="80"
             height="20"
             rx="10.0"
             fill="#1a7f37"
@@ -355,14 +355,14 @@
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
             fill="#24292f">
-            🎂 Anniversary
+            ⚖️ Balanced
         </text>
             
 
         <rect
-            x="319"
+            x="302"
             y="196"
-            width="75"
+            width="97"
             height="20"
             rx="10.0"
             fill="#1a7f37"
@@ -372,20 +372,20 @@
             stroke-width="1"/>
 
         <text
-            x="327"
+            x="310"
             y="210"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
             fill="#24292f">
-            🧪 Polyglot
+            🎂 Anniversary
         </text>
             
 
         <rect
             x="105"
             y="222"
-            width="83"
+            width="75"
             height="20"
             rx="10.0"
             fill="#1a7f37"
@@ -401,13 +401,59 @@
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
             fill="#24292f">
+            🧪 Polyglot
+        </text>
+            
+
+        <rect
+            x="186"
+            y="222"
+            width="73"
+            height="20"
+            rx="10.0"
+            fill="#1a7f37"
+            fill-opacity="0.12"
+            stroke="#1a7f37"
+            stroke-opacity="0.5"
+            stroke-width="1"/>
+
+        <text
+            x="194"
+            y="236"
+            text-anchor="start"
+            font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
+            font-size="10"
+            fill="#24292f">
+            🎊 Confetti
+        </text>
+            
+
+        <rect
+            x="265"
+            y="222"
+            width="83"
+            height="20"
+            rx="10.0"
+            fill="#1a7f37"
+            fill-opacity="0.12"
+            stroke="#1a7f37"
+            stroke-opacity="0.5"
+            stroke-width="1"/>
+
+        <text
+            x="273"
+            y="236"
+            text-anchor="start"
+            font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
+            font-size="10"
+            fill="#24292f">
             ⌛ Long haul
         </text>
             
 
         <rect
-            x="194"
-            y="222"
+            x="105"
+            y="248"
             width="80"
             height="20"
             rx="10.0"
@@ -418,8 +464,8 @@
             stroke-width="1"/>
 
         <text
-            x="202"
-            y="236"
+            x="113"
+            y="262"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
@@ -429,8 +475,8 @@
             
 
         <rect
-            x="280"
-            y="222"
+            x="191"
+            y="248"
             width="65"
             height="20"
             rx="10.0"
@@ -441,8 +487,8 @@
             stroke-width="1"/>
 
         <text
-            x="288"
-            y="236"
+            x="199"
+            y="262"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
@@ -452,7 +498,7 @@
             
 
         <rect
-            x="105"
+            x="262"
             y="248"
             width="98"
             height="20"
@@ -464,7 +510,7 @@
             stroke-width="1"/>
 
         <text
-            x="113"
+            x="270"
             y="262"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
@@ -475,8 +521,8 @@
             
 
         <rect
-            x="209"
-            y="248"
+            x="105"
+            y="274"
             width="94"
             height="20"
             rx="10.0"
@@ -487,8 +533,8 @@
             stroke-width="1"/>
 
         <text
-            x="217"
-            y="262"
+            x="113"
+            y="288"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
@@ -498,8 +544,8 @@
             
 
         <rect
-            x="309"
-            y="248"
+            x="205"
+            y="274"
             width="84"
             height="20"
             rx="10.0"
@@ -510,8 +556,8 @@
             stroke-width="1"/>
 
         <text
-            x="317"
-            y="262"
+            x="213"
+            y="288"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
@@ -521,7 +567,7 @@
             
 
         <rect
-            x="105"
+            x="295"
             y="274"
             width="108"
             height="20"
@@ -533,7 +579,7 @@
             stroke-width="1"/>
 
         <text
-            x="113"
+            x="303"
             y="288"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
@@ -544,8 +590,8 @@
             
 
         <rect
-            x="219"
-            y="274"
+            x="105"
+            y="300"
             width="90"
             height="20"
             rx="10.0"
@@ -556,8 +602,8 @@
             stroke-width="1"/>
 
         <text
-            x="227"
-            y="288"
+            x="113"
+            y="314"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
@@ -567,8 +613,8 @@
             
 
         <rect
-            x="315"
-            y="274"
+            x="201"
+            y="300"
             width="81"
             height="20"
             rx="10.0"
@@ -579,8 +625,8 @@
             stroke-width="1"/>
 
         <text
-            x="323"
-            y="288"
+            x="209"
+            y="314"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
@@ -590,7 +636,7 @@
             
 
         <rect
-            x="105"
+            x="288"
             y="300"
             width="57"
             height="20"
@@ -602,7 +648,7 @@
             stroke-width="1"/>
 
         <text
-            x="113"
+            x="296"
             y="314"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
@@ -613,8 +659,8 @@
             
 
         <rect
-            x="168"
-            y="300"
+            x="105"
+            y="326"
             width="83"
             height="20"
             rx="10.0"
@@ -625,8 +671,8 @@
             stroke-width="1"/>
 
         <text
-            x="176"
-            y="314"
+            x="113"
+            y="340"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
@@ -636,8 +682,8 @@
             
 
         <rect
-            x="257"
-            y="300"
+            x="194"
+            y="326"
             width="102"
             height="20"
             rx="10.0"
@@ -648,8 +694,8 @@
             stroke-width="1"/>
 
         <text
-            x="265"
-            y="314"
+            x="202"
+            y="340"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
@@ -659,7 +705,7 @@
             
 
         <rect
-            x="105"
+            x="302"
             y="326"
             width="84"
             height="20"
@@ -671,7 +717,7 @@
             stroke-width="1"/>
 
         <text
-            x="113"
+            x="310"
             y="340"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
@@ -682,8 +728,8 @@
             
 
         <rect
-            x="195"
-            y="326"
+            x="105"
+            y="352"
             width="110"
             height="20"
             rx="10.0"
@@ -694,8 +740,8 @@
             stroke-width="1"/>
 
         <text
-            x="203"
-            y="340"
+            x="113"
+            y="366"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
@@ -705,8 +751,8 @@
             
 
         <rect
-            x="311"
-            y="326"
+            x="221"
+            y="352"
             width="82"
             height="20"
             rx="10.0"
@@ -717,8 +763,8 @@
             stroke-width="1"/>
 
         <text
-            x="319"
-            y="340"
+            x="229"
+            y="366"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
@@ -728,7 +774,7 @@
             
 
         <rect
-            x="105"
+            x="309"
             y="352"
             width="81"
             height="20"
@@ -740,7 +786,7 @@
             stroke-width="1"/>
 
         <text
-            x="113"
+            x="317"
             y="366"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
@@ -751,8 +797,8 @@
             
 
         <rect
-            x="192"
-            y="352"
+            x="105"
+            y="378"
             width="116"
             height="20"
             rx="10.0"
@@ -763,8 +809,8 @@
             stroke-width="1"/>
 
         <text
-            x="200"
-            y="366"
+            x="113"
+            y="392"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
@@ -774,7 +820,7 @@
             
 
         <rect
-            x="105"
+            x="227"
             y="378"
             width="103"
             height="20"
@@ -786,36 +832,13 @@
             stroke-width="1"/>
 
         <text
-            x="113"
+            x="235"
             y="392"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
             fill="#24292f">
             🍂 Autumn coder
-        </text>
-            
-
-        <rect
-            x="214"
-            y="378"
-            width="107"
-            height="20"
-            rx="10.0"
-            fill="#1a7f37"
-            fill-opacity="0.12"
-            stroke="#1a7f37"
-            stroke-opacity="0.5"
-            stroke-width="1"/>
-
-        <text
-            x="222"
-            y="392"
-            text-anchor="start"
-            font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
-            font-size="10"
-            fill="#24292f">
-            🏖️ Summer break
         </text>
             
 
@@ -838,14 +861,14 @@
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
             fill="#24292f">
-            🔥 11-day streak
+            🏖️ Summer break
         </text>
             
 
         <rect
             x="218"
             y="404"
-            width="111"
+            width="107"
             height="20"
             rx="10.0"
             fill="#1a7f37"
@@ -861,37 +884,14 @@
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
             fill="#24292f">
-            🧩 Project juggler
-        </text>
-            
-
-        <rect
-            x="335"
-            y="404"
-            width="67"
-            height="20"
-            rx="10.0"
-            fill="#1a7f37"
-            fill-opacity="0.12"
-            stroke="#1a7f37"
-            stroke-opacity="0.5"
-            stroke-width="1"/>
-
-        <text
-            x="343"
-            y="418"
-            text-anchor="start"
-            font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
-            font-size="10"
-            fill="#24292f">
-            🖨️ Maker
+            🔥 11-day streak
         </text>
             
 
         <rect
             x="105"
             y="430"
-            width="131"
+            width="111"
             height="20"
             rx="10.0"
             fill="#1a7f37"
@@ -907,14 +907,14 @@
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
             fill="#24292f">
-            📚 Language collector
+            🧩 Project juggler
         </text>
             
 
         <rect
-            x="242"
+            x="222"
             y="430"
-            width="111"
+            width="67"
             height="20"
             rx="10.0"
             fill="#1a7f37"
@@ -924,20 +924,20 @@
             stroke-width="1"/>
 
         <text
-            x="250"
+            x="230"
             y="444"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
             fill="#24292f">
-            🆕 Project starter
+            🖨️ Maker
         </text>
             
 
         <rect
             x="105"
             y="456"
-            width="110"
+            width="131"
             height="20"
             rx="10.0"
             fill="#1a7f37"
@@ -953,8 +953,54 @@
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
             fill="#24292f">
+            📚 Language collector
+        </text>
+            
+
+        <rect
+            x="242"
+            y="456"
+            width="111"
+            height="20"
+            rx="10.0"
+            fill="#1a7f37"
+            fill-opacity="0.12"
+            stroke="#1a7f37"
+            stroke-opacity="0.5"
+            stroke-width="1"/>
+
+        <text
+            x="250"
+            y="470"
+            text-anchor="start"
+            font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
+            font-size="10"
+            fill="#24292f">
+            🆕 Project starter
+        </text>
+            
+
+        <rect
+            x="105"
+            y="482"
+            width="110"
+            height="20"
+            rx="10.0"
+            fill="#1a7f37"
+            fill-opacity="0.12"
+            stroke="#1a7f37"
+            stroke-opacity="0.5"
+            stroke-width="1"/>
+
+        <text
+            x="113"
+            y="496"
+            text-anchor="start"
+            font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
+            font-size="10"
+            fill="#24292f">
             🌙 Midnight coder
         </text>
             
-<text x="508" y="491" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#57606a">Updated 23 Dec 2026 14:47</text>
+<text x="508" y="517" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#57606a">Updated 23 Dec 2026 22:27</text>
 </svg>
