@@ -186,8 +186,8 @@
 <rect x="209.33" y="234.85" width="10.92" height="13.15" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
 <rect x="222.25" y="233.57" width="10.92" height="14.43" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
 <rect x="235.17" y="238.50" width="10.92" height="9.50" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
-<rect x="248.08" y="231.56" width="10.92" height="16.44" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
-<rect x="261.00" y="240.33" width="10.92" height="7.67" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
+<rect x="248.08" y="230.83" width="10.92" height="17.17" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
+<rect x="261.00" y="239.60" width="10.92" height="8.40" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
 <rect x="273.92" y="242.34" width="10.92" height="5.66" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
 <rect x="286.83" y="241.42" width="10.92" height="6.58" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
 <rect x="299.75" y="239.05" width="10.92" height="8.95" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
@@ -290,7 +290,7 @@
 <rect x="109.00" y="312.76" width="36.29" height="25.24" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
 <rect x="153.29" y="316.45" width="36.29" height="21.55" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
 <rect x="197.57" y="317.35" width="36.29" height="20.65" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
-<rect x="241.86" y="319.25" width="36.29" height="18.75" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
+<rect x="241.86" y="317.95" width="36.29" height="20.05" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
 <rect x="286.14" y="323.84" width="36.29" height="14.16" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
 <rect x="330.43" y="324.03" width="36.29" height="13.97" rx="1.5" fill="#1a7f37" fill-opacity="0.4"/>
 <rect x="374.71" y="298.00" width="36.29" height="40.00" rx="1.5" fill="#1a7f37" fill-opacity="1"/>
@@ -491,7 +491,7 @@
                 font-size="13"
                 font-weight="600"
                 fill="#24292f">
-                20:50
+                20:47
             </text>
             
 
@@ -623,7 +623,7 @@
                 font-size="13"
                 font-weight="600"
                 fill="#24292f">
-                6.7
+                6.8
             </text>
             
 
@@ -692,5 +692,5 @@
                 159 days
             </text>
             
-<text x="508" y="715" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#57606a">Updated 24 Dec 2026 11:52</text>
+<text x="508" y="715" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#57606a">Updated 24 Dec 2026 14:52</text>
 </svg>
