@@ -707,7 +707,7 @@
         <rect
             x="168"
             y="326"
-            width="83"
+            width="97"
             height="20"
             rx="10.0"
             fill="#1a7f37"
@@ -723,14 +723,14 @@
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
             fill="#24292f">
-            🗓️ Full week
+            ✨ Make a wish
         </text>
             
 
         <rect
-            x="257"
+            x="271"
             y="326"
-            width="102"
+            width="83"
             height="20"
             rx="10.0"
             fill="#1a7f37"
@@ -740,20 +740,20 @@
             stroke-width="1"/>
 
         <text
-            x="265"
+            x="279"
             y="340"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
             fill="#24292f">
-            🌓 Night and day
+            🗓️ Full week
         </text>
             
 
         <rect
             x="105"
             y="352"
-            width="84"
+            width="102"
             height="20"
             rx="10.0"
             fill="#1a7f37"
@@ -769,12 +769,35 @@
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
             fill="#24292f">
+            🌓 Night and day
+        </text>
+            
+
+        <rect
+            x="213"
+            y="352"
+            width="84"
+            height="20"
+            rx="10.0"
+            fill="#1a7f37"
+            fill-opacity="0.12"
+            stroke="#1a7f37"
+            stroke-opacity="0.5"
+            stroke-width="1"/>
+
+        <text
+            x="221"
+            y="366"
+            text-anchor="start"
+            font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
+            font-size="10"
+            fill="#24292f">
             ⚡ Comeback
         </text>
             
 
         <rect
-            x="195"
+            x="303"
             y="352"
             width="110"
             height="20"
@@ -786,7 +809,7 @@
             stroke-width="1"/>
 
         <text
-            x="203"
+            x="311"
             y="366"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
@@ -797,32 +820,9 @@
             
 
         <rect
-            x="311"
-            y="352"
-            width="82"
-            height="20"
-            rx="10.0"
-            fill="#1a7f37"
-            fill-opacity="0.12"
-            stroke="#1a7f37"
-            stroke-opacity="0.5"
-            stroke-width="1"/>
-
-        <text
-            x="319"
-            y="366"
-            text-anchor="start"
-            font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
-            font-size="10"
-            fill="#24292f">
-            🐺 Werewolf
-        </text>
-            
-
-        <rect
             x="105"
             y="378"
-            width="81"
+            width="82"
             height="20"
             rx="10.0"
             fill="#1a7f37"
@@ -838,12 +838,35 @@
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
             fill="#24292f">
+            🐺 Werewolf
+        </text>
+            
+
+        <rect
+            x="193"
+            y="378"
+            width="81"
+            height="20"
+            rx="10.0"
+            fill="#1a7f37"
+            fill-opacity="0.12"
+            stroke="#1a7f37"
+            stroke-opacity="0.5"
+            stroke-width="1"/>
+
+        <text
+            x="201"
+            y="392"
+            text-anchor="start"
+            font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
+            font-size="10"
+            fill="#24292f">
             🦉 Night owl
         </text>
             
 
         <rect
-            x="192"
+            x="280"
             y="378"
             width="116"
             height="20"
@@ -855,7 +878,7 @@
             stroke-width="1"/>
 
         <text
-            x="200"
+            x="288"
             y="392"
             text-anchor="start"
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
@@ -930,7 +953,7 @@
             font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif"
             font-size="10"
             fill="#24292f">
-            🔥 12-day streak
+            🔥 13-day streak
         </text>
             
 
@@ -1048,5 +1071,5 @@
             🌙 Midnight coder
         </text>
             
-<text x="508" y="517" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#57606a">Updated 24 Dec 2026 14:52</text>
+<text x="508" y="517" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#57606a">Updated 25 Dec 2026 12:00</text>
 </svg>
