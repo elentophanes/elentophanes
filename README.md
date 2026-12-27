@@ -9,7 +9,7 @@ When at home I have many hobbies and coding is now one of them. My hobbies inclu
 **Code**
 
 - <img src="icons/magicmirror.png" width="24" height="24" alt="MagicMirror"> **[MMM-SeasonalBorders](https://github.com/elentophanes/MMM-SeasonalBorders)**: a MagicMirror² module that draws an animated border around the mirror and changes it with the season. [Try the live preview](https://elentophanes.github.io/MMM-SeasonalBorders/preview.html) in your browser.
-- 🕷️ **[Desk_Critter](https://github.com/elentophanes/Desk_Critter)**: a little critter that sits on your taskbar and tells you when Claude, a render or a script has finished or needs you.
+- 🕷️ **[Desk_Critter](https://github.com/elentophanes/Desk_Critter)**: a little critter that sits on your taskbar and tells you when Claude, a 3D Print on a BambuLab printer, a render or a script has finished a task or needs your attentiion.
 
 **3D prints on MakerWorld**
 
