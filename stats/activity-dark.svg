@@ -375,13 +375,13 @@
             stroke="#30363d"
             stroke-width="1"/>
         
-<rect x="186.50" y="506.79" width="17.83" height="1.21" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="212.33" y="507.24" width="17.83" height="0.76" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="238.17" y="506.28" width="17.83" height="1.72" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="289.83" y="503.66" width="17.83" height="4.34" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="315.67" y="498.30" width="17.83" height="9.70" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="341.50" y="498.40" width="17.83" height="9.60" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="367.33" y="476.08" width="17.83" height="31.92" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="186.50" y="506.80" width="17.83" height="1.20" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="212.33" y="507.25" width="17.83" height="0.75" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="238.17" y="506.29" width="17.83" height="1.71" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="289.83" y="503.68" width="17.83" height="4.32" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="315.67" y="498.36" width="17.83" height="9.64" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="341.50" y="498.46" width="17.83" height="9.54" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="367.33" y="476.28" width="17.83" height="31.72" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 <rect x="393.17" y="468.00" width="17.83" height="40.00" rx="1.5" fill="#3fb950" fill-opacity="1"/>
 
         <text
@@ -539,12 +539,12 @@
         </clipPath>
         
 <g clip-path="url(#language-bar)">
-<rect x="105.00" y="548" width="134.16" height="8" fill="#3572A5"/>
-<rect x="239.16" y="548" width="120.39" height="8" fill="#e5cd45"/>
-<rect x="359.54" y="548" width="33.18" height="8" fill="#f1e05a"/>
-<rect x="392.72" y="548" width="10.79" height="8" fill="#e34c26"/>
-<rect x="403.51" y="548" width="7.75" height="8" fill="#8091aa"/>
-<rect x="411.26" y="548" width="3.74" height="8" fill="#6e7681"/>
+<rect x="105.00" y="548" width="134.70" height="8" fill="#3572A5"/>
+<rect x="239.70" y="548" width="120.02" height="8" fill="#e5cd45"/>
+<rect x="359.72" y="548" width="33.07" height="8" fill="#f1e05a"/>
+<rect x="392.79" y="548" width="10.76" height="8" fill="#e34c26"/>
+<rect x="403.55" y="548" width="7.73" height="8" fill="#8091aa"/>
+<rect x="411.28" y="548" width="3.72" height="8" fill="#6e7681"/>
 </g>
 
         <circle
@@ -561,7 +561,7 @@
             font-size="11"
             fill="#e6edf3">
             Python
-            <tspan fill="#6e7681">43.3%</tspan>
+            <tspan fill="#6e7681">43.5%</tspan>
         </text>
             
 
@@ -579,7 +579,7 @@
             font-size="11"
             fill="#e6edf3">
             OpenSCAD
-            <tspan fill="#6e7681">38.8%</tspan>
+            <tspan fill="#6e7681">38.7%</tspan>
         </text>
             
 
@@ -654,5 +654,5 @@
             <tspan fill="#6e7681">1.2%</tspan>
         </text>
             
-<text x="508" y="623" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#6e7681">Updated 30 Dec 2026 12:19</text>
+<text x="508" y="623" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#6e7681">Updated 30 Dec 2026 15:18</text>
 </svg>
