@@ -186,7 +186,7 @@
 <rect x="209.33" y="235.69" width="10.92" height="12.31" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 <rect x="222.25" y="230.05" width="10.92" height="17.95" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 <rect x="235.17" y="236.38" width="10.92" height="11.62" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="248.08" y="225.95" width="10.92" height="22.05" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="248.08" y="225.61" width="10.92" height="22.39" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 <rect x="261.00" y="232.79" width="10.92" height="15.21" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 <rect x="273.92" y="238.09" width="10.92" height="9.91" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 <rect x="286.83" y="239.28" width="10.92" height="8.72" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
@@ -290,7 +290,7 @@
 <rect x="109.00" y="310.98" width="36.29" height="27.02" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 <rect x="153.29" y="317.67" width="36.29" height="20.33" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 <rect x="197.57" y="316.20" width="36.29" height="21.80" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="241.86" y="317.92" width="36.29" height="20.08" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="241.86" y="317.76" width="36.29" height="20.24" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 <rect x="286.14" y="324.78" width="36.29" height="13.22" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 <rect x="330.43" y="314.82" width="36.29" height="23.18" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 <rect x="374.71" y="298.00" width="36.29" height="40.00" rx="1.5" fill="#3fb950" fill-opacity="1"/>
@@ -692,5 +692,5 @@
                 159 days
             </text>
             
-<text x="508" y="715" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#6e7681">Updated 31 Dec 2026 11:09</text>
+<text x="508" y="715" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#6e7681">Updated 31 Dec 2026 11:18</text>
 </svg>
