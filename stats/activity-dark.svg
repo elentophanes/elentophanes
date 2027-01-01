@@ -55,7 +55,7 @@
                 font-size="13"
                 font-weight="600"
                 fill="#e6edf3">
-                52
+                53
             </text>
             
 
@@ -99,7 +99,7 @@
                 font-size="13"
                 font-weight="600"
                 fill="#e6edf3">
-                58
+                59
             </text>
             
 
@@ -289,12 +289,12 @@
             stroke-width="1"/>
 
         <polygon
-            points="105,422 105.0,421.7 115.7,422.0 126.4,422.0 137.1,422.0 147.8,422.0 158.4,422.0 169.1,422.0 179.8,422.0 190.5,422.0 201.2,420.6 211.9,422.0 222.6,415.3 233.3,408.9 244.0,417.3 254.7,421.2 265.3,420.9 276.0,418.9 286.7,421.2 297.4,417.0 308.1,420.1 318.8,410.3 329.5,390.1 340.2,387.6 350.9,416.4 361.6,382.0 372.2,397.3 382.9,400.3 393.6,412.8 404.3,404.8 415.0,399.8 415,422"
+            points="105,422 105.0,421.7 115.7,422.0 126.4,422.0 137.1,422.0 147.8,422.0 158.4,422.0 169.1,422.0 179.8,422.0 190.5,422.0 201.2,420.6 211.9,422.0 222.6,415.3 233.3,408.9 244.0,417.3 254.7,421.2 265.3,420.9 276.0,418.9 286.7,421.2 297.4,417.0 308.1,420.1 318.8,410.3 329.5,390.1 340.2,387.6 350.9,416.4 361.6,382.0 372.2,397.3 382.9,400.3 393.6,412.8 404.3,404.8 415.0,398.1 415,422"
             fill="#3fb950"
             fill-opacity="0.15"/>
 
         <polyline
-            points="105.0,421.7 115.7,422.0 126.4,422.0 137.1,422.0 147.8,422.0 158.4,422.0 169.1,422.0 179.8,422.0 190.5,422.0 201.2,420.6 211.9,422.0 222.6,415.3 233.3,408.9 244.0,417.3 254.7,421.2 265.3,420.9 276.0,418.9 286.7,421.2 297.4,417.0 308.1,420.1 318.8,410.3 329.5,390.1 340.2,387.6 350.9,416.4 361.6,382.0 372.2,397.3 382.9,400.3 393.6,412.8 404.3,404.8 415.0,399.8"
+            points="105.0,421.7 115.7,422.0 126.4,422.0 137.1,422.0 147.8,422.0 158.4,422.0 169.1,422.0 179.8,422.0 190.5,422.0 201.2,420.6 211.9,422.0 222.6,415.3 233.3,408.9 244.0,417.3 254.7,421.2 265.3,420.9 276.0,418.9 286.7,421.2 297.4,417.0 308.1,420.1 318.8,410.3 329.5,390.1 340.2,387.6 350.9,416.4 361.6,382.0 372.2,397.3 382.9,400.3 393.6,412.8 404.3,404.8 415.0,398.1"
             fill="none"
             stroke="#3fb950"
             stroke-width="1.5"
@@ -375,15 +375,15 @@
             stroke="#30363d"
             stroke-width="1"/>
         
-<rect x="160.67" y="506.96" width="17.83" height="1.04" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="186.50" y="507.35" width="17.83" height="0.65" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="212.33" y="506.53" width="17.83" height="1.47" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="264.00" y="504.29" width="17.83" height="3.71" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="289.83" y="499.72" width="17.83" height="8.28" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="315.67" y="499.80" width="17.83" height="8.20" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
-<rect x="341.50" y="480.73" width="17.83" height="27.27" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="160.67" y="506.97" width="17.83" height="1.03" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="186.50" y="507.36" width="17.83" height="0.64" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="212.33" y="506.54" width="17.83" height="1.46" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="264.00" y="504.31" width="17.83" height="3.69" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="289.83" y="499.77" width="17.83" height="8.23" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="315.67" y="499.85" width="17.83" height="8.15" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="341.50" y="480.90" width="17.83" height="27.10" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 <rect x="367.33" y="468.00" width="17.83" height="40.00" rx="1.5" fill="#3fb950" fill-opacity="1"/>
-<rect x="393.17" y="507.70" width="17.83" height="0.30" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
+<rect x="393.17" y="505.26" width="17.83" height="2.74" rx="1.5" fill="#3fb950" fill-opacity="0.4"/>
 
         <text
             x="117.9"
@@ -540,12 +540,12 @@
         </clipPath>
         
 <g clip-path="url(#language-bar)">
-<rect x="105.00" y="548" width="134.19" height="8" fill="#3572A5"/>
-<rect x="239.19" y="548" width="111.15" height="8" fill="#e5cd45"/>
-<rect x="350.34" y="548" width="42.88" height="8" fill="#f1e05a"/>
-<rect x="393.21" y="548" width="10.47" height="8" fill="#e34c26"/>
-<rect x="403.68" y="548" width="6.97" height="8" fill="#8091aa"/>
-<rect x="410.66" y="548" width="4.34" height="8" fill="#6e7681"/>
+<rect x="105.00" y="548" width="130.64" height="8" fill="#3572A5"/>
+<rect x="235.64" y="548" width="107.42" height="8" fill="#e5cd45"/>
+<rect x="343.06" y="548" width="50.31" height="8" fill="#f1e05a"/>
+<rect x="393.37" y="548" width="10.37" height="8" fill="#e34c26"/>
+<rect x="403.75" y="548" width="6.89" height="8" fill="#8091aa"/>
+<rect x="410.63" y="548" width="4.37" height="8" fill="#6e7681"/>
 </g>
 
         <circle
@@ -562,7 +562,7 @@
             font-size="11"
             fill="#e6edf3">
             Python
-            <tspan fill="#6e7681">43.3%</tspan>
+            <tspan fill="#6e7681">42.1%</tspan>
         </text>
             
 
@@ -580,7 +580,7 @@
             font-size="11"
             fill="#e6edf3">
             OpenSCAD
-            <tspan fill="#6e7681">35.9%</tspan>
+            <tspan fill="#6e7681">34.7%</tspan>
         </text>
             
 
@@ -598,7 +598,7 @@
             font-size="11"
             fill="#e6edf3">
             JavaScript
-            <tspan fill="#6e7681">13.8%</tspan>
+            <tspan fill="#6e7681">16.2%</tspan>
         </text>
             
 
@@ -616,7 +616,7 @@
             font-size="11"
             fill="#e6edf3">
             HTML
-            <tspan fill="#6e7681">3.4%</tspan>
+            <tspan fill="#6e7681">3.3%</tspan>
         </text>
             
 
@@ -655,5 +655,5 @@
             <tspan fill="#6e7681">1.4%</tspan>
         </text>
             
-<text x="508" y="623" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#6e7681">Updated 1 Jan 2027 12:44</text>
+<text x="508" y="623" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="8" fill="#6e7681">Updated 1 Jan 2027 15:57</text>
 </svg>
